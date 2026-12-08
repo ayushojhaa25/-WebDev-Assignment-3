@@ -1,0 +1,207 @@
+/* General CSS */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263449;
+}
+
+/* Header with Flexbox */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1456a0;
+    color: white;
+    padding: 15px 7%;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Hero Section with Flexbox */
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px 10%;
+    background: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero span {
+    color: #e46b48;
+    animation: colorchange 3s infinite alternate;
+}
+
+.hero img {
+    width: 220px;
+    border-radius: 50%;
+    animation: float 3s infinite ease-in-out;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background: #1456a0;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #0b3769;
+}
+
+/* Sections */
+
+section {
+    padding: 40px 10%;
+    text-align: center;
+}
+
+/* Grid Layout */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #ccc;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Contact Form */
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    background: #1456a0;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0b3769;
+}
+
+/* Footer */
+
+footer {
+    background: #12365e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Animations */
+
+@keyframes colorchange {
+    from {
+        color: #e46b48;
+    }
+
+    to {
+        color: #1456a0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 560px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
